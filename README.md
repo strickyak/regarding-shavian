@@ -1,6 +1,8 @@
 # regarding-shavian
 
-Pure-Go English-to-Shavian translator and PDF typesetter built around an inspectable Intermediate JSON document format.
+Pure-Go English-to-Shavian translator (`cmd/en2shaw`) and PDF typesetter (`cmd/shaw2pdf`) built around an inspectable Intermediate JSON document format.
+
+Also supports marking some Parts Of Speech with colors (`--color-pos`) and primary and secondary syllable stress with macrons (`--show-stress`).
 
 Licensed under the [MIT License](./LICENSE). See [THIRD_PARTY_NOTICES.md](./THIRD_PARTY_NOTICES.md) for upstream MIT credits (**The Read Lexicon** `Shavian-info/readlex`, **Noah Burney** `nwah/to-shavian`, **ISLEdict** UIUC, and **winkJS** `wink-pos-tagger` / `wink-lexicon` / `wink-lemmatizer`).
 
