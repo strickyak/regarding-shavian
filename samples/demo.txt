@@ -1,0 +1,7 @@
+Regarding Shavian: An English-to-Shavian Typesetting Demonstration
+
+George Bernard Shaw left part of his estate to fund a new phonemic alphabet for English. Kingsley Read won the competition and named the script Shavian in Shaw's honor.
+
+Notice how part-of-speech disambiguates English homographs: I like to read, and I have read many remarkable books. Please record the new musical record before the cold wind begins to wind down. They live in a lively studio where unusual objects never cause anyone to object.
+
+Multi-syllable words with tall yew vowels—such as music, united, continue, reputation, universal, and education—sit alongside aardvarks, dictionaries, photography, and exuberant imagination!

@@ -1,0 +1,3469 @@
+{
+  "version": 1,
+  "title": "·𐑮𐑦𐑜𐑸𐑛𐑦𐑙 ·𐑖𐑱𐑝𐑾𐑯 (Regarding Shavian)",
+  "dialect": "readlex",
+  "paragraphs": [
+    {
+      "tokens": [
+        {
+          "kind": "word",
+          "latin": "Regarding",
+          "shavian": "𐑮𐑦𐑜𐑸𐑛𐑦𐑙",
+          "pos": "VBG",
+          "pos_group": "verb",
+          "lemma": "regard",
+          "syllables": 3,
+          "letters": [
+            {
+              "r": "𐑮"
+            },
+            {
+              "r": "𐑦",
+              "vowel": true
+            },
+            {
+              "r": "𐑜"
+            },
+            {
+              "r": "𐑸",
+              "vowel": true,
+              "stress": 1
+            },
+            {
+              "r": "𐑛"
+            },
+            {
+              "r": "𐑦",
+              "vowel": true
+            },
+            {
+              "r": "𐑙"
+            }
+          ]
+        },
+        {
+          "kind": "space",
+          "latin": " ",
+          "shavian": " "
+        },
+        {
+          "kind": "word",
+          "latin": "Shavian",
+          "shavian": "·𐑖𐑱𐑝𐑾𐑯",
+          "pos": "NNP",
+          "pos_group": "noun",
+          "lemma": "shavian",
+          "proper": true,
+          "syllables": 2,
+          "letters": [
+            {
+              "r": "·"
+            },
+            {
+              "r": "𐑖"
+            },
+            {
+              "r": "𐑱",
+              "vowel": true,
+              "stress": 1
+            },
+            {
+              "r": "𐑝"
+            },
+            {
+              "r": "𐑾",
+              "vowel": true
+            },
+            {
+              "r": "𐑯"
+            }
+          ]
+        },
+        {
+          "kind": "punct",
+          "latin": ":",
+          "shavian": ":",
+          "pos": ":",
+          "pos_group": "other"
+        },
+        {
+          "kind": "space",
+          "latin": " ",
+          "shavian": " "
+        },
+        {
+          "kind": "word",
+          "latin": "An",
+          "shavian": "𐑩𐑯",
+          "pos": "DT",
+          "pos_group": "other",
+          "syllables": 1,
+          "letters": [
+            {
+              "r": "𐑩",
+              "vowel": true,
+              "stress": 1
+            },
+            {
+              "r": "𐑯"
+            }
+          ]
+        },
+        {
+          "kind": "space",
+          "latin": " ",
+          "shavian": " "
+        },
+        {
+          "kind": "word",
+          "latin": "English-to-Shavian",
+          "shavian": "𐑦𐑙𐑜𐑤𐑦𐑖-𐑑-𐑖𐑱𐑝𐑾𐑯",
+          "pos": "NNP",
+          "pos_group": "noun",
+          "lemma": "english-to-shavian",
+          "syllables": 5,
+          "letters": [
+            {
+              "r": "𐑦",
+              "vowel": true,
+              "stress": 1
+            },
+            {
+              "r": "𐑙"
+            },
+            {
+              "r": "𐑜"
+            },
+            {
+              "r": "𐑤"
+            },
+            {
+              "r": "𐑦",
+              "vowel": true
+            },
+            {
+              "r": "𐑖"
+            },
+            {
+              "r": "-"
+            },
+            {
+              "r": "𐑑"
+            },
+            {
+              "r": "-"
+            },
+            {
+              "r": "𐑖"
+            },
+            {
+              "r": "𐑱",
+              "vowel": true,
+              "stress": 1
+            },
+            {
+              "r": "𐑝"
+            },
+            {
+              "r": "𐑾",
+              "vowel": true
+            },
+            {
+              "r": "𐑯"
+            }
+          ]
+        },
+        {
+          "kind": "space",
+          "latin": " ",
+          "shavian": " "
+        },
+        {
+          "kind": "word",
+          "latin": "Typesetting",
+          "shavian": "𐑑𐑲𐑐𐑕𐑧𐑑𐑦𐑙",
+          "pos": "VBG",
+          "pos_group": "verb",
+          "lemma": "typeset",
+          "syllables": 3,
+          "letters": [
+            {
+              "r": "𐑑"
+            },
+            {
+              "r": "𐑲",
+              "vowel": true,
+              "stress": 1
+            },
+            {
+              "r": "𐑐"
+            },
+            {
+              "r": "𐑕"
+            },
+            {
+              "r": "𐑧",
+              "vowel": true
+            },
+            {
+              "r": "𐑑"
+            },
+            {
+              "r": "𐑦",
+              "vowel": true
+            },
+            {
+              "r": "𐑙"
+            }
+          ]
+        },
+        {
+          "kind": "space",
+          "latin": " ",
+          "shavian": " "
+        },
+        {
+          "kind": "word",
+          "latin": "Demonstration",
+          "shavian": "·𐑛𐑧𐑥𐑩𐑯𐑕𐑑𐑮𐑱𐑖𐑩𐑯",
+          "pos": "NNP",
+          "pos_group": "noun",
+          "lemma": "demonstration",
+          "proper": true,
+          "syllables": 4,
+          "letters": [
+            {
+              "r": "·"
+            },
+            {
+              "r": "𐑛"
+            },
+            {
+              "r": "𐑧",
+              "vowel": true,
+              "stress": 2
+            },
+            {
+              "r": "𐑥"
+            },
+            {
+              "r": "𐑩",
+              "vowel": true
+            },
+            {
+              "r": "𐑯"
+            },
+            {
+              "r": "𐑕"
+            },
+            {
+              "r": "𐑑"
+            },
+            {
+              "r": "𐑮"
+            },
+            {
+              "r": "𐑱",
+              "vowel": true,
+              "stress": 1
+            },
+            {
+              "r": "𐑖"
+            },
+            {
+              "r": "𐑩",
+              "vowel": true
+            },
+            {
+              "r": "𐑯"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tokens": [
+        {
+          "kind": "word",
+          "latin": "George",
+          "shavian": "·𐑡𐑹𐑡",
+          "pos": "NNP",
+          "pos_group": "noun",
+          "lemma": "george",
+          "proper": true,
+          "syllables": 1,
+          "letters": [
+            {
+              "r": "·"
+            },
+            {
+              "r": "𐑡"
+            },
+            {
+              "r": "𐑹",
+              "vowel": true,
+              "stress": 1
+            },
+            {
+              "r": "𐑡"
+            }
+          ]
+        },
+        {
+          "kind": "space",
+          "latin": " ",
+          "shavian": " "
+        },
+        {
+          "kind": "word",
+          "latin": "Bernard",
+          "shavian": "·𐑚𐑻𐑯𐑼𐑛",
+          "pos": "NNP",
+          "pos_group": "noun",
+          "lemma": "bernard",
+          "proper": true,
+          "syllables": 2,
+          "letters": [
+            {
+              "r": "·"
+            },
+            {
+              "r": "𐑚"
+            },
+            {
+              "r": "𐑻",
+              "vowel": true,
+              "stress": 1
+            },
+            {
+              "r": "𐑯"
+            },
+            {
+              "r": "𐑼",
+              "vowel": true
+            },
+            {
+              "r": "𐑛"
+            }
+          ]
+        },
+        {
+          "kind": "space",
+          "latin": " ",
+          "shavian": " "
+        },
+        {
+          "kind": "word",
+          "latin": "Shaw",
+          "shavian": "·𐑖𐑷",
+          "pos": "NNP",
+          "pos_group": "noun",
+          "lemma": "shaw",
+          "proper": true,
+          "syllables": 1,
+          "letters": [
+            {
+              "r": "·"
+            },
+            {
+              "r": "𐑖"
+            },
+            {
+              "r": "𐑷",
+              "vowel": true,
+              "stress": 1
+            }
+          ]
+        },
+        {
+          "kind": "space",
+          "latin": " ",
+          "shavian": " "
+        },
+        {
+          "kind": "word",
+          "latin": "left",
+          "shavian": "𐑤𐑧𐑓𐑑",
+          "pos": "VBN",
+          "pos_group": "verb",
+          "lemma": "leave",
+          "syllables": 1,
+          "letters": [
+            {
+              "r": "𐑤"
+            },
+            {
+              "r": "𐑧",
+              "vowel": true,
+              "stress": 1
+            },
+            {
+              "r": "𐑓"
+            },
+            {
+              "r": "𐑑"
+            }
+          ]
+        },
+        {
+          "kind": "space",
+          "latin": " ",
+          "shavian": " "
+        },
+        {
+          "kind": "word",
+          "latin": "part",
+          "shavian": "𐑐𐑸𐑑",
+          "pos": "NN",
+          "pos_group": "noun",
+          "lemma": "part",
+          "syllables": 1,
+          "letters": [
+            {
+              "r": "𐑐"
+            },
+            {
+              "r": "𐑸",
+              "vowel": true,
+              "stress": 1
+            },
+            {
+              "r": "𐑑"
+            }
+          ]
+        },
+        {
+          "kind": "space",
+          "latin": " ",
+          "shavian": " "
+        },
+        {
+          "kind": "word",
+          "latin": "of",
+          "shavian": "𐑝",
+          "pos": "IN",
+          "pos_group": "other",
+          "syllables": 1,
+          "letters": [
+            {
+              "r": "𐑝"
+            }
+          ]
+        },
+        {
+          "kind": "space",
+          "latin": " ",
+          "shavian": " "
+        },
+        {
+          "kind": "word",
+          "latin": "his",
+          "shavian": "𐑣𐑦𐑟",
+          "pos": "PRP$",
+          "pos_group": "other",
+          "syllables": 1,
+          "letters": [
+            {
+              "r": "𐑣"
+            },
+            {
+              "r": "𐑦",
+              "vowel": true,
+              "stress": 1
+            },
+            {
+              "r": "𐑟"
+            }
+          ]
+        },
+        {
+          "kind": "space",
+          "latin": " ",
+          "shavian": " "
+        },
+        {
+          "kind": "word",
+          "latin": "estate",
+          "shavian": "𐑦𐑕𐑑𐑱𐑑",
+          "pos": "NN",
+          "pos_group": "noun",
+          "lemma": "estate",
+          "syllables": 2,
+          "letters": [
+            {
+              "r": "𐑦",
+              "vowel": true
+            },
+            {
+              "r": "𐑕"
+            },
+            {
+              "r": "𐑑"
+            },
+            {
+              "r": "𐑱",
+              "vowel": true,
+              "stress": 1
+            },
+            {
+              "r": "𐑑"
+            }
+          ]
+        },
+        {
+          "kind": "space",
+          "latin": " ",
+          "shavian": " "
+        },
+        {
+          "kind": "word",
+          "latin": "to",
+          "shavian": "𐑑",
+          "pos": "TO",
+          "pos_group": "other",
+          "syllables": 1,
+          "letters": [
+            {
+              "r": "𐑑"
+            }
+          ]
+        },
+        {
+          "kind": "space",
+          "latin": " ",
+          "shavian": " "
+        },
+        {
+          "kind": "word",
+          "latin": "fund",
+          "shavian": "𐑓𐑳𐑯𐑛",
+          "pos": "VB",
+          "pos_group": "verb",
+          "lemma": "fund",
+          "syllables": 1,
+          "letters": [
+            {
+              "r": "𐑓"
+            },
+            {
+              "r": "𐑳",
+              "vowel": true,
+              "stress": 1
+            },
+            {
+              "r": "𐑯"
+            },
+            {
+              "r": "𐑛"
+            }
+          ]
+        },
+        {
+          "kind": "space",
+          "latin": " ",
+          "shavian": " "
+        },
+        {
+          "kind": "word",
+          "latin": "a",
+          "shavian": "𐑩",
+          "pos": "DT",
+          "pos_group": "other",
+          "syllables": 1,
+          "letters": [
+            {
+              "r": "𐑩",
+              "vowel": true,
+              "stress": 1
+            }
+          ]
+        },
+        {
+          "kind": "space",
+          "latin": " ",
+          "shavian": " "
+        },
+        {
+          "kind": "word",
+          "latin": "new",
+          "shavian": "𐑯𐑿",
+          "pos": "JJ",
+          "pos_group": "adj",
+          "lemma": "new",
+          "syllables": 1,
+          "letters": [
+            {
+              "r": "𐑯"
+            },
+            {
+              "r": "𐑿",
+              "vowel": true,
+              "stress": 1
+            }
+          ]
+        },
+        {
+          "kind": "space",
+          "latin": " ",
+          "shavian": " "
+        },
+        {
+          "kind": "word",
+          "latin": "phonemic",
+          "shavian": "𐑓𐑩𐑯𐑰𐑥𐑦𐑒",
+          "pos": "JJ",
+          "pos_group": "adj",
+          "lemma": "phonemic",
+          "syllables": 3,
+          "letters": [
+            {
+              "r": "𐑓"
+            },
+            {
+              "r": "𐑩",
+              "vowel": true
+            },
+            {
+              "r": "𐑯"
+            },
+            {
+              "r": "𐑰",
+              "vowel": true,
+              "stress": 1
+            },
+            {
+              "r": "𐑥"
+            },
+            {
+              "r": "𐑦",
+              "vowel": true
+            },
+            {
+              "r": "𐑒"
+            }
+          ]
+        },
+        {
+          "kind": "space",
+          "latin": " ",
+          "shavian": " "
+        },
+        {
+          "kind": "word",
+          "latin": "alphabet",
+          "shavian": "𐑨𐑤𐑓𐑩𐑚𐑧𐑑",
+          "pos": "NN",
+          "pos_group": "noun",
+          "lemma": "alphabet",
+          "syllables": 3,
+          "letters": [
+            {
+              "r": "𐑨",
+              "vowel": true,
+              "stress": 1
+            },
+            {
+              "r": "𐑤"
+            },
+            {
+              "r": "𐑓"
+            },
+            {
+              "r": "𐑩",
+              "vowel": true
+            },
+            {
+              "r": "𐑚"
+            },
+            {
+              "r": "𐑧",
+              "vowel": true
+            },
+            {
+              "r": "𐑑"
+            }
+          ]
+        },
+        {
+          "kind": "space",
+          "latin": " ",
+          "shavian": " "
+        },
+        {
+          "kind": "word",
+          "latin": "for",
+          "shavian": "𐑓",
+          "pos": "IN",
+          "pos_group": "other",
+          "syllables": 1,
+          "letters": [
+            {
+              "r": "𐑓"
+            }
+          ]
+        },
+        {
+          "kind": "space",
+          "latin": " ",
+          "shavian": " "
+        },
+        {
+          "kind": "word",
+          "latin": "English",
+          "shavian": "·𐑦𐑙𐑜𐑤𐑦𐑖",
+          "pos": "NNP",
+          "pos_group": "noun",
+          "lemma": "english",
+          "proper": true,
+          "syllables": 2,
+          "letters": [
+            {
+              "r": "·"
+            },
+            {
+              "r": "𐑦",
+              "vowel": true,
+              "stress": 1
+            },
+            {
+              "r": "𐑙"
+            },
+            {
+              "r": "𐑜"
+            },
+            {
+              "r": "𐑤"
+            },
+            {
+              "r": "𐑦",
+              "vowel": true
+            },
+            {
+              "r": "𐑖"
+            }
+          ]
+        },
+        {
+          "kind": "punct",
+          "latin": ".",
+          "shavian": ".",
+          "pos": ".",
+          "pos_group": "other"
+        },
+        {
+          "kind": "space",
+          "latin": " ",
+          "shavian": " "
+        },
+        {
+          "kind": "word",
+          "latin": "Kingsley",
+          "shavian": "·𐑒𐑦𐑙𐑟𐑤𐑦",
+          "pos": "NNP",
+          "pos_group": "noun",
+          "lemma": "kingsley",
+          "proper": true,
+          "syllables": 2,
+          "letters": [
+            {
+              "r": "·"
+            },
+            {
+              "r": "𐑒"
+            },
+            {
+              "r": "𐑦",
+              "vowel": true,
+              "stress": 1
+            },
+            {
+              "r": "𐑙"
+            },
+            {
+              "r": "𐑟"
+            },
+            {
+              "r": "𐑤"
+            },
+            {
+              "r": "𐑦",
+              "vowel": true
+            }
+          ]
+        },
+        {
+          "kind": "space",
+          "latin": " ",
+          "shavian": " "
+        },
+        {
+          "kind": "word",
+          "latin": "Read",
+          "shavian": "·𐑮𐑰𐑛",
+          "pos": "NNP",
+          "pos_group": "noun",
+          "lemma": "read",
+          "proper": true,
+          "syllables": 1,
+          "letters": [
+            {
+              "r": "·"
+            },
+            {
+              "r": "𐑮"
+            },
+            {
+              "r": "𐑰",
+              "vowel": true,
+              "stress": 1
+            },
+            {
+              "r": "𐑛"
+            }
+          ]
+        },
+        {
+          "kind": "space",
+          "latin": " ",
+          "shavian": " "
+        },
+        {
+          "kind": "word",
+          "latin": "won",
+          "shavian": "𐑢𐑳𐑯",
+          "pos": "VBN",
+          "pos_group": "verb",
+          "lemma": "win",
+          "syllables": 1,
+          "letters": [
+            {
+              "r": "𐑢"
+            },
+            {
+              "r": "𐑳",
+              "vowel": true,
+              "stress": 1
+            },
+            {
+              "r": "𐑯"
+            }
+          ]
+        },
+        {
+          "kind": "space",
+          "latin": " ",
+          "shavian": " "
+        },
+        {
+          "kind": "word",
+          "latin": "the",
+          "shavian": "𐑞",
+          "pos": "DT",
+          "pos_group": "other",
+          "syllables": 1,
+          "letters": [
+            {
+              "r": "𐑞"
+            }
+          ]
+        },
+        {
+          "kind": "space",
+          "latin": " ",
+          "shavian": " "
+        },
+        {
+          "kind": "word",
+          "latin": "competition",
+          "shavian": "𐑒𐑪𐑥𐑐𐑩𐑑𐑦𐑖𐑩𐑯",
+          "pos": "NN",
+          "pos_group": "noun",
+          "lemma": "competition",
+          "syllables": 4,
+          "letters": [
+            {
+              "r": "𐑒"
+            },
+            {
+              "r": "𐑪",
+              "vowel": true,
+              "stress": 2
+            },
+            {
+              "r": "𐑥"
+            },
+            {
+              "r": "𐑐"
+            },
+            {
+              "r": "𐑩",
+              "vowel": true
+            },
+            {
+              "r": "𐑑"
+            },
+            {
+              "r": "𐑦",
+              "vowel": true,
+              "stress": 1
+            },
+            {
+              "r": "𐑖"
+            },
+            {
+              "r": "𐑩",
+              "vowel": true
+            },
+            {
+              "r": "𐑯"
+            }
+          ]
+        },
+        {
+          "kind": "space",
+          "latin": " ",
+          "shavian": " "
+        },
+        {
+          "kind": "word",
+          "latin": "and",
+          "shavian": "𐑯",
+          "pos": "CC",
+          "pos_group": "other",
+          "syllables": 1,
+          "letters": [
+            {
+              "r": "𐑯"
+            }
+          ]
+        },
+        {
+          "kind": "space",
+          "latin": " ",
+          "shavian": " "
+        },
+        {
+          "kind": "word",
+          "latin": "named",
+          "shavian": "𐑯𐑱𐑥𐑛",
+          "pos": "VBN",
+          "pos_group": "verb",
+          "lemma": "name",
+          "syllables": 1,
+          "letters": [
+            {
+              "r": "𐑯"
+            },
+            {
+              "r": "𐑱",
+              "vowel": true,
+              "stress": 1
+            },
+            {
+              "r": "𐑥"
+            },
+            {
+              "r": "𐑛"
+            }
+          ]
+        },
+        {
+          "kind": "space",
+          "latin": " ",
+          "shavian": " "
+        },
+        {
+          "kind": "word",
+          "latin": "the",
+          "shavian": "𐑞",
+          "pos": "DT",
+          "pos_group": "other",
+          "syllables": 1,
+          "letters": [
+            {
+              "r": "𐑞"
+            }
+          ]
+        },
+        {
+          "kind": "space",
+          "latin": " ",
+          "shavian": " "
+        },
+        {
+          "kind": "word",
+          "latin": "script",
+          "shavian": "𐑕𐑒𐑮𐑦𐑐𐑑",
+          "pos": "NN",
+          "pos_group": "noun",
+          "lemma": "script",
+          "syllables": 1,
+          "letters": [
+            {
+              "r": "𐑕"
+            },
+            {
+              "r": "𐑒"
+            },
+            {
+              "r": "𐑮"
+            },
+            {
+              "r": "𐑦",
+              "vowel": true,
+              "stress": 1
+            },
+            {
+              "r": "𐑐"
+            },
+            {
+              "r": "𐑑"
+            }
+          ]
+        },
+        {
+          "kind": "space",
+          "latin": " ",
+          "shavian": " "
+        },
+        {
+          "kind": "word",
+          "latin": "Shavian",
+          "shavian": "·𐑖𐑱𐑝𐑾𐑯",
+          "pos": "NNP",
+          "pos_group": "noun",
+          "lemma": "shavian",
+          "proper": true,
+          "syllables": 2,
+          "letters": [
+            {
+              "r": "·"
+            },
+            {
+              "r": "𐑖"
+            },
+            {
+              "r": "𐑱",
+              "vowel": true,
+              "stress": 1
+            },
+            {
+              "r": "𐑝"
+            },
+            {
+              "r": "𐑾",
+              "vowel": true
+            },
+            {
+              "r": "𐑯"
+            }
+          ]
+        },
+        {
+          "kind": "space",
+          "latin": " ",
+          "shavian": " "
+        },
+        {
+          "kind": "word",
+          "latin": "in",
+          "shavian": "𐑦𐑯",
+          "pos": "IN",
+          "pos_group": "other",
+          "syllables": 1,
+          "letters": [
+            {
+              "r": "𐑦",
+              "vowel": true,
+              "stress": 1
+            },
+            {
+              "r": "𐑯"
+            }
+          ]
+        },
+        {
+          "kind": "space",
+          "latin": " ",
+          "shavian": " "
+        },
+        {
+          "kind": "word",
+          "latin": "Shaw's",
+          "shavian": "·𐑖𐑷𐑟",
+          "pos": "NNP",
+          "pos_group": "noun",
+          "lemma": "shaw",
+          "proper": true,
+          "syllables": 1,
+          "letters": [
+            {
+              "r": "·"
+            },
+            {
+              "r": "𐑖"
+            },
+            {
+              "r": "𐑷",
+              "vowel": true,
+              "stress": 1
+            },
+            {
+              "r": "𐑟"
+            }
+          ]
+        },
+        {
+          "kind": "space",
+          "latin": " ",
+          "shavian": " "
+        },
+        {
+          "kind": "word",
+          "latin": "honor",
+          "shavian": "𐑪𐑯𐑼",
+          "pos": "NN",
+          "pos_group": "noun",
+          "lemma": "honor",
+          "syllables": 2,
+          "letters": [
+            {
+              "r": "𐑪",
+              "vowel": true,
+              "stress": 1
+            },
+            {
+              "r": "𐑯"
+            },
+            {
+              "r": "𐑼",
+              "vowel": true
+            }
+          ]
+        },
+        {
+          "kind": "punct",
+          "latin": ".",
+          "shavian": ".",
+          "pos": ".",
+          "pos_group": "other"
+        }
+      ]
+    },
+    {
+      "tokens": [
+        {
+          "kind": "word",
+          "latin": "Notice",
+          "shavian": "𐑯𐑴𐑑𐑦𐑕",
+          "pos": "NN",
+          "pos_group": "noun",
+          "lemma": "notice",
+          "syllables": 2,
+          "letters": [
+            {
+              "r": "𐑯"
+            },
+            {
+              "r": "𐑴",
+              "vowel": true,
+              "stress": 1
+            },
+            {
+              "r": "𐑑"
+            },
+            {
+              "r": "𐑦",
+              "vowel": true
+            },
+            {
+              "r": "𐑕"
+            }
+          ]
+        },
+        {
+          "kind": "space",
+          "latin": " ",
+          "shavian": " "
+        },
+        {
+          "kind": "word",
+          "latin": "how",
+          "shavian": "𐑣𐑬",
+          "pos": "WRB",
+          "pos_group": "other",
+          "syllables": 1,
+          "letters": [
+            {
+              "r": "𐑣"
+            },
+            {
+              "r": "𐑬",
+              "vowel": true,
+              "stress": 1
+            }
+          ]
+        },
+        {
+          "kind": "space",
+          "latin": " ",
+          "shavian": " "
+        },
+        {
+          "kind": "word",
+          "latin": "part-of-speech",
+          "shavian": "𐑐𐑸𐑑-𐑝-𐑕𐑐𐑰𐑗",
+          "pos": "NNP",
+          "pos_group": "noun",
+          "lemma": "part-of-speech",
+          "syllables": 3,
+          "letters": [
+            {
+              "r": "𐑐"
+            },
+            {
+              "r": "𐑸",
+              "vowel": true,
+              "stress": 1
+            },
+            {
+              "r": "𐑑"
+            },
+            {
+              "r": "-"
+            },
+            {
+              "r": "𐑝"
+            },
+            {
+              "r": "-"
+            },
+            {
+              "r": "𐑕"
+            },
+            {
+              "r": "𐑐"
+            },
+            {
+              "r": "𐑰",
+              "vowel": true,
+              "stress": 2
+            },
+            {
+              "r": "𐑗"
+            }
+          ]
+        },
+        {
+          "kind": "space",
+          "latin": " ",
+          "shavian": " "
+        },
+        {
+          "kind": "word",
+          "latin": "disambiguates",
+          "shavian": "𐑛𐑦𐑕𐑨𐑥𐑚𐑦𐑜𐑘𐑫𐑱𐑑𐑕",
+          "pos": "NNS",
+          "pos_group": "noun",
+          "lemma": "disambiguates",
+          "syllables": 5,
+          "letters": [
+            {
+              "r": "𐑛"
+            },
+            {
+              "r": "𐑦",
+              "vowel": true,
+              "stress": 2
+            },
+            {
+              "r": "𐑕"
+            },
+            {
+              "r": "𐑨",
+              "vowel": true
+            },
+            {
+              "r": "𐑥"
+            },
+            {
+              "r": "𐑚"
+            },
+            {
+              "r": "𐑦",
+              "vowel": true,
+              "stress": 1
+            },
+            {
+              "r": "𐑜"
+            },
+            {
+              "r": "𐑘"
+            },
+            {
+              "r": "𐑫",
+              "vowel": true
+            },
+            {
+              "r": "𐑱",
+              "vowel": true,
+              "stress": 2
+            },
+            {
+              "r": "𐑑"
+            },
+            {
+              "r": "𐑕"
+            }
+          ]
+        },
+        {
+          "kind": "space",
+          "latin": " ",
+          "shavian": " "
+        },
+        {
+          "kind": "word",
+          "latin": "English",
+          "shavian": "·𐑦𐑙𐑜𐑤𐑦𐑖",
+          "pos": "NNP",
+          "pos_group": "noun",
+          "lemma": "english",
+          "proper": true,
+          "syllables": 2,
+          "letters": [
+            {
+              "r": "·"
+            },
+            {
+              "r": "𐑦",
+              "vowel": true,
+              "stress": 1
+            },
+            {
+              "r": "𐑙"
+            },
+            {
+              "r": "𐑜"
+            },
+            {
+              "r": "𐑤"
+            },
+            {
+              "r": "𐑦",
+              "vowel": true
+            },
+            {
+              "r": "𐑖"
+            }
+          ]
+        },
+        {
+          "kind": "space",
+          "latin": " ",
+          "shavian": " "
+        },
+        {
+          "kind": "word",
+          "latin": "homographs",
+          "shavian": "𐑣𐑪𐑥𐑩𐑜𐑮𐑨𐑓𐑕",
+          "pos": "NNS",
+          "pos_group": "noun",
+          "lemma": "homograph",
+          "syllables": 3,
+          "letters": [
+            {
+              "r": "𐑣"
+            },
+            {
+              "r": "𐑪",
+              "vowel": true,
+              "stress": 1
+            },
+            {
+              "r": "𐑥"
+            },
+            {
+              "r": "𐑩",
+              "vowel": true
+            },
+            {
+              "r": "𐑜"
+            },
+            {
+              "r": "𐑮"
+            },
+            {
+              "r": "𐑨",
+              "vowel": true
+            },
+            {
+              "r": "𐑓"
+            },
+            {
+              "r": "𐑕"
+            }
+          ]
+        },
+        {
+          "kind": "punct",
+          "latin": ":",
+          "shavian": ":",
+          "pos": ":",
+          "pos_group": "other"
+        },
+        {
+          "kind": "space",
+          "latin": " ",
+          "shavian": " "
+        },
+        {
+          "kind": "word",
+          "latin": "I",
+          "shavian": "𐑲",
+          "pos": "PRP",
+          "pos_group": "other",
+          "syllables": 1,
+          "letters": [
+            {
+              "r": "𐑲",
+              "vowel": true,
+              "stress": 1
+            }
+          ]
+        },
+        {
+          "kind": "space",
+          "latin": " ",
+          "shavian": " "
+        },
+        {
+          "kind": "word",
+          "latin": "like",
+          "shavian": "𐑤𐑲𐑒",
+          "pos": "VBP",
+          "pos_group": "verb",
+          "lemma": "like",
+          "syllables": 1,
+          "letters": [
+            {
+              "r": "𐑤"
+            },
+            {
+              "r": "𐑲",
+              "vowel": true,
+              "stress": 1
+            },
+            {
+              "r": "𐑒"
+            }
+          ]
+        },
+        {
+          "kind": "space",
+          "latin": " ",
+          "shavian": " "
+        },
+        {
+          "kind": "word",
+          "latin": "to",
+          "shavian": "𐑑",
+          "pos": "TO",
+          "pos_group": "other",
+          "syllables": 1,
+          "letters": [
+            {
+              "r": "𐑑"
+            }
+          ]
+        },
+        {
+          "kind": "space",
+          "latin": " ",
+          "shavian": " "
+        },
+        {
+          "kind": "word",
+          "latin": "read",
+          "shavian": "𐑮𐑰𐑛",
+          "pos": "VB",
+          "pos_group": "verb",
+          "lemma": "read",
+          "syllables": 1,
+          "letters": [
+            {
+              "r": "𐑮"
+            },
+            {
+              "r": "𐑰",
+              "vowel": true,
+              "stress": 1
+            },
+            {
+              "r": "𐑛"
+            }
+          ]
+        },
+        {
+          "kind": "punct",
+          "latin": ",",
+          "shavian": ",",
+          "pos": ",",
+          "pos_group": "other"
+        },
+        {
+          "kind": "space",
+          "latin": " ",
+          "shavian": " "
+        },
+        {
+          "kind": "word",
+          "latin": "and",
+          "shavian": "𐑯",
+          "pos": "CC",
+          "pos_group": "other",
+          "syllables": 1,
+          "letters": [
+            {
+              "r": "𐑯"
+            }
+          ]
+        },
+        {
+          "kind": "space",
+          "latin": " ",
+          "shavian": " "
+        },
+        {
+          "kind": "word",
+          "latin": "I",
+          "shavian": "𐑲",
+          "pos": "PRP",
+          "pos_group": "other",
+          "syllables": 1,
+          "letters": [
+            {
+              "r": "𐑲",
+              "vowel": true,
+              "stress": 1
+            }
+          ]
+        },
+        {
+          "kind": "space",
+          "latin": " ",
+          "shavian": " "
+        },
+        {
+          "kind": "word",
+          "latin": "have",
+          "shavian": "𐑣𐑨𐑝",
+          "pos": "VBP",
+          "pos_group": "verb",
+          "lemma": "have",
+          "syllables": 1,
+          "letters": [
+            {
+              "r": "𐑣"
+            },
+            {
+              "r": "𐑨",
+              "vowel": true,
+              "stress": 1
+            },
+            {
+              "r": "𐑝"
+            }
+          ]
+        },
+        {
+          "kind": "space",
+          "latin": " ",
+          "shavian": " "
+        },
+        {
+          "kind": "word",
+          "latin": "read",
+          "shavian": "𐑮𐑧𐑛",
+          "pos": "VBN",
+          "pos_group": "verb",
+          "lemma": "read",
+          "syllables": 1,
+          "letters": [
+            {
+              "r": "𐑮"
+            },
+            {
+              "r": "𐑧",
+              "vowel": true,
+              "stress": 1
+            },
+            {
+              "r": "𐑛"
+            }
+          ]
+        },
+        {
+          "kind": "space",
+          "latin": " ",
+          "shavian": " "
+        },
+        {
+          "kind": "word",
+          "latin": "many",
+          "shavian": "𐑥𐑧𐑯𐑦",
+          "pos": "JJ",
+          "pos_group": "adj",
+          "lemma": "many",
+          "syllables": 2,
+          "letters": [
+            {
+              "r": "𐑥"
+            },
+            {
+              "r": "𐑧",
+              "vowel": true,
+              "stress": 1
+            },
+            {
+              "r": "𐑯"
+            },
+            {
+              "r": "𐑦",
+              "vowel": true
+            }
+          ]
+        },
+        {
+          "kind": "space",
+          "latin": " ",
+          "shavian": " "
+        },
+        {
+          "kind": "word",
+          "latin": "remarkable",
+          "shavian": "𐑮𐑦𐑥𐑸𐑒𐑩𐑚𐑩𐑤",
+          "pos": "JJ",
+          "pos_group": "adj",
+          "lemma": "remarkable",
+          "syllables": 4,
+          "letters": [
+            {
+              "r": "𐑮"
+            },
+            {
+              "r": "𐑦",
+              "vowel": true
+            },
+            {
+              "r": "𐑥"
+            },
+            {
+              "r": "𐑸",
+              "vowel": true,
+              "stress": 1
+            },
+            {
+              "r": "𐑒"
+            },
+            {
+              "r": "𐑩",
+              "vowel": true
+            },
+            {
+              "r": "𐑚"
+            },
+            {
+              "r": "𐑩",
+              "vowel": true
+            },
+            {
+              "r": "𐑤"
+            }
+          ]
+        },
+        {
+          "kind": "space",
+          "latin": " ",
+          "shavian": " "
+        },
+        {
+          "kind": "word",
+          "latin": "books",
+          "shavian": "𐑚𐑫𐑒𐑕",
+          "pos": "NNS",
+          "pos_group": "noun",
+          "lemma": "book",
+          "syllables": 1,
+          "letters": [
+            {
+              "r": "𐑚"
+            },
+            {
+              "r": "𐑫",
+              "vowel": true,
+              "stress": 1
+            },
+            {
+              "r": "𐑒"
+            },
+            {
+              "r": "𐑕"
+            }
+          ]
+        },
+        {
+          "kind": "punct",
+          "latin": ".",
+          "shavian": ".",
+          "pos": ".",
+          "pos_group": "other"
+        },
+        {
+          "kind": "space",
+          "latin": " ",
+          "shavian": " "
+        },
+        {
+          "kind": "word",
+          "latin": "Please",
+          "shavian": "𐑐𐑤𐑰𐑟",
+          "pos": "UH",
+          "pos_group": "other",
+          "syllables": 1,
+          "letters": [
+            {
+              "r": "𐑐"
+            },
+            {
+              "r": "𐑤"
+            },
+            {
+              "r": "𐑰",
+              "vowel": true,
+              "stress": 1
+            },
+            {
+              "r": "𐑟"
+            }
+          ]
+        },
+        {
+          "kind": "space",
+          "latin": " ",
+          "shavian": " "
+        },
+        {
+          "kind": "word",
+          "latin": "record",
+          "shavian": "𐑮𐑦𐑒𐑹𐑛",
+          "pos": "VB",
+          "pos_group": "verb",
+          "lemma": "record",
+          "syllables": 2,
+          "letters": [
+            {
+              "r": "𐑮"
+            },
+            {
+              "r": "𐑦",
+              "vowel": true
+            },
+            {
+              "r": "𐑒"
+            },
+            {
+              "r": "𐑹",
+              "vowel": true,
+              "stress": 1
+            },
+            {
+              "r": "𐑛"
+            }
+          ]
+        },
+        {
+          "kind": "space",
+          "latin": " ",
+          "shavian": " "
+        },
+        {
+          "kind": "word",
+          "latin": "the",
+          "shavian": "𐑞",
+          "pos": "DT",
+          "pos_group": "other",
+          "syllables": 1,
+          "letters": [
+            {
+              "r": "𐑞"
+            }
+          ]
+        },
+        {
+          "kind": "space",
+          "latin": " ",
+          "shavian": " "
+        },
+        {
+          "kind": "word",
+          "latin": "new",
+          "shavian": "𐑯𐑿",
+          "pos": "JJ",
+          "pos_group": "adj",
+          "lemma": "new",
+          "syllables": 1,
+          "letters": [
+            {
+              "r": "𐑯"
+            },
+            {
+              "r": "𐑿",
+              "vowel": true,
+              "stress": 1
+            }
+          ]
+        },
+        {
+          "kind": "space",
+          "latin": " ",
+          "shavian": " "
+        },
+        {
+          "kind": "word",
+          "latin": "musical",
+          "shavian": "𐑥𐑿𐑟𐑦𐑒𐑩𐑤",
+          "pos": "JJ",
+          "pos_group": "adj",
+          "lemma": "musical",
+          "syllables": 3,
+          "letters": [
+            {
+              "r": "𐑥"
+            },
+            {
+              "r": "𐑿",
+              "vowel": true,
+              "stress": 1
+            },
+            {
+              "r": "𐑟"
+            },
+            {
+              "r": "𐑦",
+              "vowel": true
+            },
+            {
+              "r": "𐑒"
+            },
+            {
+              "r": "𐑩",
+              "vowel": true
+            },
+            {
+              "r": "𐑤"
+            }
+          ]
+        },
+        {
+          "kind": "space",
+          "latin": " ",
+          "shavian": " "
+        },
+        {
+          "kind": "word",
+          "latin": "record",
+          "shavian": "𐑮𐑧𐑒𐑹𐑛",
+          "pos": "NN",
+          "pos_group": "noun",
+          "lemma": "record",
+          "syllables": 2,
+          "letters": [
+            {
+              "r": "𐑮"
+            },
+            {
+              "r": "𐑧",
+              "vowel": true,
+              "stress": 1
+            },
+            {
+              "r": "𐑒"
+            },
+            {
+              "r": "𐑹",
+              "vowel": true
+            },
+            {
+              "r": "𐑛"
+            }
+          ]
+        },
+        {
+          "kind": "space",
+          "latin": " ",
+          "shavian": " "
+        },
+        {
+          "kind": "word",
+          "latin": "before",
+          "shavian": "𐑚𐑦𐑓𐑹",
+          "pos": "IN",
+          "pos_group": "other",
+          "syllables": 2,
+          "letters": [
+            {
+              "r": "𐑚"
+            },
+            {
+              "r": "𐑦",
+              "vowel": true
+            },
+            {
+              "r": "𐑓"
+            },
+            {
+              "r": "𐑹",
+              "vowel": true,
+              "stress": 1
+            }
+          ]
+        },
+        {
+          "kind": "space",
+          "latin": " ",
+          "shavian": " "
+        },
+        {
+          "kind": "word",
+          "latin": "the",
+          "shavian": "𐑞",
+          "pos": "DT",
+          "pos_group": "other",
+          "syllables": 1,
+          "letters": [
+            {
+              "r": "𐑞"
+            }
+          ]
+        },
+        {
+          "kind": "space",
+          "latin": " ",
+          "shavian": " "
+        },
+        {
+          "kind": "word",
+          "latin": "cold",
+          "shavian": "𐑒𐑴𐑤𐑛",
+          "pos": "JJ",
+          "pos_group": "adj",
+          "lemma": "cold",
+          "syllables": 1,
+          "letters": [
+            {
+              "r": "𐑒"
+            },
+            {
+              "r": "𐑴",
+              "vowel": true,
+              "stress": 1
+            },
+            {
+              "r": "𐑤"
+            },
+            {
+              "r": "𐑛"
+            }
+          ]
+        },
+        {
+          "kind": "space",
+          "latin": " ",
+          "shavian": " "
+        },
+        {
+          "kind": "word",
+          "latin": "wind",
+          "shavian": "𐑢𐑦𐑯𐑛",
+          "pos": "NN",
+          "pos_group": "noun",
+          "lemma": "wind",
+          "syllables": 1,
+          "letters": [
+            {
+              "r": "𐑢"
+            },
+            {
+              "r": "𐑦",
+              "vowel": true,
+              "stress": 1
+            },
+            {
+              "r": "𐑯"
+            },
+            {
+              "r": "𐑛"
+            }
+          ]
+        },
+        {
+          "kind": "space",
+          "latin": " ",
+          "shavian": " "
+        },
+        {
+          "kind": "word",
+          "latin": "begins",
+          "shavian": "𐑚𐑦𐑜𐑦𐑯𐑟",
+          "pos": "VBZ",
+          "pos_group": "verb",
+          "lemma": "begin",
+          "syllables": 2,
+          "letters": [
+            {
+              "r": "𐑚"
+            },
+            {
+              "r": "𐑦",
+              "vowel": true
+            },
+            {
+              "r": "𐑜"
+            },
+            {
+              "r": "𐑦",
+              "vowel": true,
+              "stress": 1
+            },
+            {
+              "r": "𐑯"
+            },
+            {
+              "r": "𐑟"
+            }
+          ]
+        },
+        {
+          "kind": "space",
+          "latin": " ",
+          "shavian": " "
+        },
+        {
+          "kind": "word",
+          "latin": "to",
+          "shavian": "𐑑",
+          "pos": "TO",
+          "pos_group": "other",
+          "syllables": 1,
+          "letters": [
+            {
+              "r": "𐑑"
+            }
+          ]
+        },
+        {
+          "kind": "space",
+          "latin": " ",
+          "shavian": " "
+        },
+        {
+          "kind": "word",
+          "latin": "wind",
+          "shavian": "𐑢𐑲𐑯𐑛",
+          "pos": "VB",
+          "pos_group": "verb",
+          "lemma": "wind",
+          "syllables": 1,
+          "letters": [
+            {
+              "r": "𐑢"
+            },
+            {
+              "r": "𐑲",
+              "vowel": true,
+              "stress": 1
+            },
+            {
+              "r": "𐑯"
+            },
+            {
+              "r": "𐑛"
+            }
+          ]
+        },
+        {
+          "kind": "space",
+          "latin": " ",
+          "shavian": " "
+        },
+        {
+          "kind": "word",
+          "latin": "down",
+          "shavian": "𐑛𐑬𐑯",
+          "pos": "RB",
+          "pos_group": "other",
+          "syllables": 1,
+          "letters": [
+            {
+              "r": "𐑛"
+            },
+            {
+              "r": "𐑬",
+              "vowel": true,
+              "stress": 1
+            },
+            {
+              "r": "𐑯"
+            }
+          ]
+        },
+        {
+          "kind": "punct",
+          "latin": ".",
+          "shavian": ".",
+          "pos": ".",
+          "pos_group": "other"
+        },
+        {
+          "kind": "space",
+          "latin": " ",
+          "shavian": " "
+        },
+        {
+          "kind": "word",
+          "latin": "They",
+          "shavian": "𐑞𐑱",
+          "pos": "PRP",
+          "pos_group": "other",
+          "syllables": 1,
+          "letters": [
+            {
+              "r": "𐑞"
+            },
+            {
+              "r": "𐑱",
+              "vowel": true,
+              "stress": 1
+            }
+          ]
+        },
+        {
+          "kind": "space",
+          "latin": " ",
+          "shavian": " "
+        },
+        {
+          "kind": "word",
+          "latin": "live",
+          "shavian": "𐑤𐑦𐑝",
+          "pos": "VBP",
+          "pos_group": "verb",
+          "lemma": "live",
+          "syllables": 1,
+          "letters": [
+            {
+              "r": "𐑤"
+            },
+            {
+              "r": "𐑦",
+              "vowel": true,
+              "stress": 1
+            },
+            {
+              "r": "𐑝"
+            }
+          ]
+        },
+        {
+          "kind": "space",
+          "latin": " ",
+          "shavian": " "
+        },
+        {
+          "kind": "word",
+          "latin": "in",
+          "shavian": "𐑦𐑯",
+          "pos": "IN",
+          "pos_group": "other",
+          "syllables": 1,
+          "letters": [
+            {
+              "r": "𐑦",
+              "vowel": true,
+              "stress": 1
+            },
+            {
+              "r": "𐑯"
+            }
+          ]
+        },
+        {
+          "kind": "space",
+          "latin": " ",
+          "shavian": " "
+        },
+        {
+          "kind": "word",
+          "latin": "a",
+          "shavian": "𐑩",
+          "pos": "DT",
+          "pos_group": "other",
+          "syllables": 1,
+          "letters": [
+            {
+              "r": "𐑩",
+              "vowel": true,
+              "stress": 1
+            }
+          ]
+        },
+        {
+          "kind": "space",
+          "latin": " ",
+          "shavian": " "
+        },
+        {
+          "kind": "word",
+          "latin": "lively",
+          "shavian": "𐑤𐑲𐑝𐑤𐑦",
+          "pos": "JJ",
+          "pos_group": "adj",
+          "lemma": "lively",
+          "syllables": 2,
+          "letters": [
+            {
+              "r": "𐑤"
+            },
+            {
+              "r": "𐑲",
+              "vowel": true,
+              "stress": 1
+            },
+            {
+              "r": "𐑝"
+            },
+            {
+              "r": "𐑤"
+            },
+            {
+              "r": "𐑦",
+              "vowel": true
+            }
+          ]
+        },
+        {
+          "kind": "space",
+          "latin": " ",
+          "shavian": " "
+        },
+        {
+          "kind": "word",
+          "latin": "studio",
+          "shavian": "𐑕𐑑𐑿𐑛𐑦𐑴",
+          "pos": "NN",
+          "pos_group": "noun",
+          "lemma": "studio",
+          "syllables": 3,
+          "letters": [
+            {
+              "r": "𐑕"
+            },
+            {
+              "r": "𐑑"
+            },
+            {
+              "r": "𐑿",
+              "vowel": true,
+              "stress": 1
+            },
+            {
+              "r": "𐑛"
+            },
+            {
+              "r": "𐑦",
+              "vowel": true
+            },
+            {
+              "r": "𐑴",
+              "vowel": true
+            }
+          ]
+        },
+        {
+          "kind": "space",
+          "latin": " ",
+          "shavian": " "
+        },
+        {
+          "kind": "word",
+          "latin": "where",
+          "shavian": "𐑢𐑺",
+          "pos": "WRB",
+          "pos_group": "other",
+          "syllables": 1,
+          "letters": [
+            {
+              "r": "𐑢"
+            },
+            {
+              "r": "𐑺",
+              "vowel": true,
+              "stress": 1
+            }
+          ]
+        },
+        {
+          "kind": "space",
+          "latin": " ",
+          "shavian": " "
+        },
+        {
+          "kind": "word",
+          "latin": "unusual",
+          "shavian": "𐑳𐑯𐑿𐑠𐑫𐑩𐑤",
+          "pos": "JJ",
+          "pos_group": "adj",
+          "lemma": "unusual",
+          "syllables": 4,
+          "letters": [
+            {
+              "r": "𐑳",
+              "vowel": true
+            },
+            {
+              "r": "𐑯"
+            },
+            {
+              "r": "𐑿",
+              "vowel": true,
+              "stress": 1
+            },
+            {
+              "r": "𐑠"
+            },
+            {
+              "r": "𐑫",
+              "vowel": true
+            },
+            {
+              "r": "𐑩",
+              "vowel": true
+            },
+            {
+              "r": "𐑤"
+            }
+          ]
+        },
+        {
+          "kind": "space",
+          "latin": " ",
+          "shavian": " "
+        },
+        {
+          "kind": "word",
+          "latin": "objects",
+          "shavian": "𐑪𐑚𐑡𐑧𐑒𐑑𐑕",
+          "pos": "NNS",
+          "pos_group": "noun",
+          "lemma": "object",
+          "syllables": 2,
+          "letters": [
+            {
+              "r": "𐑪",
+              "vowel": true,
+              "stress": 1
+            },
+            {
+              "r": "𐑚"
+            },
+            {
+              "r": "𐑡"
+            },
+            {
+              "r": "𐑧",
+              "vowel": true
+            },
+            {
+              "r": "𐑒"
+            },
+            {
+              "r": "𐑑"
+            },
+            {
+              "r": "𐑕"
+            }
+          ]
+        },
+        {
+          "kind": "space",
+          "latin": " ",
+          "shavian": " "
+        },
+        {
+          "kind": "word",
+          "latin": "never",
+          "shavian": "𐑯𐑧𐑝𐑼",
+          "pos": "RB",
+          "pos_group": "other",
+          "syllables": 2,
+          "letters": [
+            {
+              "r": "𐑯"
+            },
+            {
+              "r": "𐑧",
+              "vowel": true,
+              "stress": 1
+            },
+            {
+              "r": "𐑝"
+            },
+            {
+              "r": "𐑼",
+              "vowel": true
+            }
+          ]
+        },
+        {
+          "kind": "space",
+          "latin": " ",
+          "shavian": " "
+        },
+        {
+          "kind": "word",
+          "latin": "cause",
+          "shavian": "𐑒𐑷𐑟",
+          "pos": "VBP",
+          "pos_group": "verb",
+          "lemma": "cause",
+          "syllables": 1,
+          "letters": [
+            {
+              "r": "𐑒"
+            },
+            {
+              "r": "𐑷",
+              "vowel": true,
+              "stress": 1
+            },
+            {
+              "r": "𐑟"
+            }
+          ]
+        },
+        {
+          "kind": "space",
+          "latin": " ",
+          "shavian": " "
+        },
+        {
+          "kind": "word",
+          "latin": "anyone",
+          "shavian": "𐑧𐑯𐑦𐑢𐑳𐑯",
+          "pos": "NN",
+          "pos_group": "noun",
+          "lemma": "anyone",
+          "syllables": 3,
+          "letters": [
+            {
+              "r": "𐑧",
+              "vowel": true,
+              "stress": 1
+            },
+            {
+              "r": "𐑯"
+            },
+            {
+              "r": "𐑦",
+              "vowel": true
+            },
+            {
+              "r": "𐑢"
+            },
+            {
+              "r": "𐑳",
+              "vowel": true
+            },
+            {
+              "r": "𐑯"
+            }
+          ]
+        },
+        {
+          "kind": "space",
+          "latin": " ",
+          "shavian": " "
+        },
+        {
+          "kind": "word",
+          "latin": "to",
+          "shavian": "𐑑",
+          "pos": "TO",
+          "pos_group": "other",
+          "syllables": 1,
+          "letters": [
+            {
+              "r": "𐑑"
+            }
+          ]
+        },
+        {
+          "kind": "space",
+          "latin": " ",
+          "shavian": " "
+        },
+        {
+          "kind": "word",
+          "latin": "object",
+          "shavian": "𐑩𐑚𐑡𐑧𐑒𐑑",
+          "pos": "VB",
+          "pos_group": "verb",
+          "lemma": "object",
+          "syllables": 2,
+          "letters": [
+            {
+              "r": "𐑩",
+              "vowel": true
+            },
+            {
+              "r": "𐑚"
+            },
+            {
+              "r": "𐑡"
+            },
+            {
+              "r": "𐑧",
+              "vowel": true,
+              "stress": 1
+            },
+            {
+              "r": "𐑒"
+            },
+            {
+              "r": "𐑑"
+            }
+          ]
+        },
+        {
+          "kind": "punct",
+          "latin": ".",
+          "shavian": ".",
+          "pos": ".",
+          "pos_group": "other"
+        }
+      ]
+    },
+    {
+      "tokens": [
+        {
+          "kind": "word",
+          "latin": "Multi-syllable",
+          "shavian": "𐑥𐑳𐑤𐑑𐑦-𐑕𐑦𐑤𐑩𐑚𐑩𐑤",
+          "pos": "NNP",
+          "pos_group": "noun",
+          "lemma": "multi-syllable",
+          "syllables": 5,
+          "letters": [
+            {
+              "r": "𐑥"
+            },
+            {
+              "r": "𐑳",
+              "vowel": true,
+              "stress": 1
+            },
+            {
+              "r": "𐑤"
+            },
+            {
+              "r": "𐑑"
+            },
+            {
+              "r": "𐑦",
+              "vowel": true
+            },
+            {
+              "r": "-"
+            },
+            {
+              "r": "𐑕"
+            },
+            {
+              "r": "𐑦",
+              "vowel": true,
+              "stress": 1
+            },
+            {
+              "r": "𐑤"
+            },
+            {
+              "r": "𐑩",
+              "vowel": true
+            },
+            {
+              "r": "𐑚"
+            },
+            {
+              "r": "𐑩",
+              "vowel": true
+            },
+            {
+              "r": "𐑤"
+            }
+          ]
+        },
+        {
+          "kind": "space",
+          "latin": " ",
+          "shavian": " "
+        },
+        {
+          "kind": "word",
+          "latin": "words",
+          "shavian": "𐑢𐑻𐑛𐑟",
+          "pos": "NNS",
+          "pos_group": "noun",
+          "lemma": "word",
+          "syllables": 1,
+          "letters": [
+            {
+              "r": "𐑢"
+            },
+            {
+              "r": "𐑻",
+              "vowel": true,
+              "stress": 1
+            },
+            {
+              "r": "𐑛"
+            },
+            {
+              "r": "𐑟"
+            }
+          ]
+        },
+        {
+          "kind": "space",
+          "latin": " ",
+          "shavian": " "
+        },
+        {
+          "kind": "word",
+          "latin": "with",
+          "shavian": "𐑢𐑦𐑞",
+          "pos": "IN",
+          "pos_group": "other",
+          "syllables": 1,
+          "letters": [
+            {
+              "r": "𐑢"
+            },
+            {
+              "r": "𐑦",
+              "vowel": true,
+              "stress": 1
+            },
+            {
+              "r": "𐑞"
+            }
+          ]
+        },
+        {
+          "kind": "space",
+          "latin": " ",
+          "shavian": " "
+        },
+        {
+          "kind": "word",
+          "latin": "tall",
+          "shavian": "𐑑𐑷𐑤",
+          "pos": "JJ",
+          "pos_group": "adj",
+          "lemma": "tall",
+          "syllables": 1,
+          "letters": [
+            {
+              "r": "𐑑"
+            },
+            {
+              "r": "𐑷",
+              "vowel": true,
+              "stress": 1
+            },
+            {
+              "r": "𐑤"
+            }
+          ]
+        },
+        {
+          "kind": "space",
+          "latin": " ",
+          "shavian": " "
+        },
+        {
+          "kind": "word",
+          "latin": "yew",
+          "shavian": "𐑿",
+          "pos": "NN",
+          "pos_group": "noun",
+          "lemma": "yew",
+          "syllables": 1,
+          "letters": [
+            {
+              "r": "𐑿",
+              "vowel": true,
+              "stress": 1
+            }
+          ]
+        },
+        {
+          "kind": "space",
+          "latin": " ",
+          "shavian": " "
+        },
+        {
+          "kind": "word",
+          "latin": "vowels",
+          "shavian": "𐑝𐑬𐑩𐑤𐑟",
+          "pos": "NNS",
+          "pos_group": "noun",
+          "lemma": "vowel",
+          "syllables": 2,
+          "letters": [
+            {
+              "r": "𐑝"
+            },
+            {
+              "r": "𐑬",
+              "vowel": true,
+              "stress": 1
+            },
+            {
+              "r": "𐑩",
+              "vowel": true
+            },
+            {
+              "r": "𐑤"
+            },
+            {
+              "r": "𐑟"
+            }
+          ]
+        },
+        {
+          "kind": "punct",
+          "latin": "—",
+          "shavian": "—",
+          "pos": ":",
+          "pos_group": "other"
+        },
+        {
+          "kind": "word",
+          "latin": "such",
+          "shavian": "𐑕𐑳𐑗",
+          "pos": "JJ",
+          "pos_group": "adj",
+          "lemma": "such",
+          "syllables": 1,
+          "letters": [
+            {
+              "r": "𐑕"
+            },
+            {
+              "r": "𐑳",
+              "vowel": true,
+              "stress": 1
+            },
+            {
+              "r": "𐑗"
+            }
+          ]
+        },
+        {
+          "kind": "space",
+          "latin": " ",
+          "shavian": " "
+        },
+        {
+          "kind": "word",
+          "latin": "as",
+          "shavian": "𐑨𐑟",
+          "pos": "IN",
+          "pos_group": "other",
+          "syllables": 1,
+          "letters": [
+            {
+              "r": "𐑨",
+              "vowel": true,
+              "stress": 1
+            },
+            {
+              "r": "𐑟"
+            }
+          ]
+        },
+        {
+          "kind": "space",
+          "latin": " ",
+          "shavian": " "
+        },
+        {
+          "kind": "word",
+          "latin": "music",
+          "shavian": "𐑥𐑿𐑟𐑦𐑒",
+          "pos": "NN",
+          "pos_group": "noun",
+          "lemma": "music",
+          "syllables": 2,
+          "letters": [
+            {
+              "r": "𐑥"
+            },
+            {
+              "r": "𐑿",
+              "vowel": true,
+              "stress": 1
+            },
+            {
+              "r": "𐑟"
+            },
+            {
+              "r": "𐑦",
+              "vowel": true
+            },
+            {
+              "r": "𐑒"
+            }
+          ]
+        },
+        {
+          "kind": "punct",
+          "latin": ",",
+          "shavian": ",",
+          "pos": ",",
+          "pos_group": "other"
+        },
+        {
+          "kind": "space",
+          "latin": " ",
+          "shavian": " "
+        },
+        {
+          "kind": "word",
+          "latin": "united",
+          "shavian": "𐑿𐑯𐑲𐑑𐑩𐑛",
+          "pos": "VBN",
+          "pos_group": "verb",
+          "lemma": "unite",
+          "syllables": 3,
+          "letters": [
+            {
+              "r": "𐑿",
+              "vowel": true
+            },
+            {
+              "r": "𐑯"
+            },
+            {
+              "r": "𐑲",
+              "vowel": true,
+              "stress": 1
+            },
+            {
+              "r": "𐑑"
+            },
+            {
+              "r": "𐑩",
+              "vowel": true
+            },
+            {
+              "r": "𐑛"
+            }
+          ]
+        },
+        {
+          "kind": "punct",
+          "latin": ",",
+          "shavian": ",",
+          "pos": ",",
+          "pos_group": "other"
+        },
+        {
+          "kind": "space",
+          "latin": " ",
+          "shavian": " "
+        },
+        {
+          "kind": "word",
+          "latin": "continue",
+          "shavian": "𐑒𐑩𐑯𐑑𐑦𐑯𐑿",
+          "pos": "VB",
+          "pos_group": "verb",
+          "lemma": "continue",
+          "syllables": 3,
+          "letters": [
+            {
+              "r": "𐑒"
+            },
+            {
+              "r": "𐑩",
+              "vowel": true
+            },
+            {
+              "r": "𐑯"
+            },
+            {
+              "r": "𐑑"
+            },
+            {
+              "r": "𐑦",
+              "vowel": true,
+              "stress": 1
+            },
+            {
+              "r": "𐑯"
+            },
+            {
+              "r": "𐑿",
+              "vowel": true
+            }
+          ]
+        },
+        {
+          "kind": "punct",
+          "latin": ",",
+          "shavian": ",",
+          "pos": ",",
+          "pos_group": "other"
+        },
+        {
+          "kind": "space",
+          "latin": " ",
+          "shavian": " "
+        },
+        {
+          "kind": "word",
+          "latin": "reputation",
+          "shavian": "𐑮𐑧𐑐𐑘𐑩𐑑𐑱𐑖𐑩𐑯",
+          "pos": "NN",
+          "pos_group": "noun",
+          "lemma": "reputation",
+          "syllables": 4,
+          "letters": [
+            {
+              "r": "𐑮"
+            },
+            {
+              "r": "𐑧",
+              "vowel": true,
+              "stress": 2
+            },
+            {
+              "r": "𐑐"
+            },
+            {
+              "r": "𐑘"
+            },
+            {
+              "r": "𐑩",
+              "vowel": true
+            },
+            {
+              "r": "𐑑"
+            },
+            {
+              "r": "𐑱",
+              "vowel": true,
+              "stress": 1
+            },
+            {
+              "r": "𐑖"
+            },
+            {
+              "r": "𐑩",
+              "vowel": true
+            },
+            {
+              "r": "𐑯"
+            }
+          ]
+        },
+        {
+          "kind": "punct",
+          "latin": ",",
+          "shavian": ",",
+          "pos": ",",
+          "pos_group": "other"
+        },
+        {
+          "kind": "space",
+          "latin": " ",
+          "shavian": " "
+        },
+        {
+          "kind": "word",
+          "latin": "universal",
+          "shavian": "𐑿𐑯𐑦𐑝𐑻𐑕𐑩𐑤",
+          "pos": "JJ",
+          "pos_group": "adj",
+          "lemma": "universal",
+          "syllables": 4,
+          "letters": [
+            {
+              "r": "𐑿",
+              "vowel": true,
+              "stress": 2
+            },
+            {
+              "r": "𐑯"
+            },
+            {
+              "r": "𐑦",
+              "vowel": true
+            },
+            {
+              "r": "𐑝"
+            },
+            {
+              "r": "𐑻",
+              "vowel": true,
+              "stress": 1
+            },
+            {
+              "r": "𐑕"
+            },
+            {
+              "r": "𐑩",
+              "vowel": true
+            },
+            {
+              "r": "𐑤"
+            }
+          ]
+        },
+        {
+          "kind": "punct",
+          "latin": ",",
+          "shavian": ",",
+          "pos": ",",
+          "pos_group": "other"
+        },
+        {
+          "kind": "space",
+          "latin": " ",
+          "shavian": " "
+        },
+        {
+          "kind": "word",
+          "latin": "and",
+          "shavian": "𐑯",
+          "pos": "CC",
+          "pos_group": "other",
+          "syllables": 1,
+          "letters": [
+            {
+              "r": "𐑯"
+            }
+          ]
+        },
+        {
+          "kind": "space",
+          "latin": " ",
+          "shavian": " "
+        },
+        {
+          "kind": "word",
+          "latin": "education",
+          "shavian": "𐑧𐑡𐑩𐑒𐑱𐑖𐑩𐑯",
+          "pos": "NN",
+          "pos_group": "noun",
+          "lemma": "education",
+          "syllables": 4,
+          "letters": [
+            {
+              "r": "𐑧",
+              "vowel": true,
+              "stress": 2
+            },
+            {
+              "r": "𐑡"
+            },
+            {
+              "r": "𐑩",
+              "vowel": true
+            },
+            {
+              "r": "𐑒"
+            },
+            {
+              "r": "𐑱",
+              "vowel": true,
+              "stress": 1
+            },
+            {
+              "r": "𐑖"
+            },
+            {
+              "r": "𐑩",
+              "vowel": true
+            },
+            {
+              "r": "𐑯"
+            }
+          ]
+        },
+        {
+          "kind": "punct",
+          "latin": "—",
+          "shavian": "—",
+          "pos": ":",
+          "pos_group": "other"
+        },
+        {
+          "kind": "word",
+          "latin": "sit",
+          "shavian": "𐑕𐑦𐑑",
+          "pos": "VB",
+          "pos_group": "verb",
+          "lemma": "sit",
+          "syllables": 1,
+          "letters": [
+            {
+              "r": "𐑕"
+            },
+            {
+              "r": "𐑦",
+              "vowel": true,
+              "stress": 1
+            },
+            {
+              "r": "𐑑"
+            }
+          ]
+        },
+        {
+          "kind": "space",
+          "latin": " ",
+          "shavian": " "
+        },
+        {
+          "kind": "word",
+          "latin": "alongside",
+          "shavian": "𐑩𐑤𐑪𐑙𐑕𐑲𐑛",
+          "pos": "IN",
+          "pos_group": "other",
+          "syllables": 3,
+          "letters": [
+            {
+              "r": "𐑩",
+              "vowel": true
+            },
+            {
+              "r": "𐑤"
+            },
+            {
+              "r": "𐑪",
+              "vowel": true,
+              "stress": 2
+            },
+            {
+              "r": "𐑙"
+            },
+            {
+              "r": "𐑕"
+            },
+            {
+              "r": "𐑲",
+              "vowel": true,
+              "stress": 1
+            },
+            {
+              "r": "𐑛"
+            }
+          ]
+        },
+        {
+          "kind": "space",
+          "latin": " ",
+          "shavian": " "
+        },
+        {
+          "kind": "word",
+          "latin": "aardvarks",
+          "shavian": "𐑸𐑛𐑝𐑸𐑒𐑕",
+          "pos": "NNS",
+          "pos_group": "noun",
+          "lemma": "aardvark",
+          "syllables": 2,
+          "letters": [
+            {
+              "r": "𐑸",
+              "vowel": true,
+              "stress": 1
+            },
+            {
+              "r": "𐑛"
+            },
+            {
+              "r": "𐑝"
+            },
+            {
+              "r": "𐑸",
+              "vowel": true
+            },
+            {
+              "r": "𐑒"
+            },
+            {
+              "r": "𐑕"
+            }
+          ]
+        },
+        {
+          "kind": "punct",
+          "latin": ",",
+          "shavian": ",",
+          "pos": ",",
+          "pos_group": "other"
+        },
+        {
+          "kind": "space",
+          "latin": " ",
+          "shavian": " "
+        },
+        {
+          "kind": "word",
+          "latin": "dictionaries",
+          "shavian": "𐑛𐑦𐑒𐑖𐑩𐑯𐑼𐑦𐑟",
+          "pos": "NNS",
+          "pos_group": "noun",
+          "lemma": "dictionary",
+          "syllables": 4,
+          "letters": [
+            {
+              "r": "𐑛"
+            },
+            {
+              "r": "𐑦",
+              "vowel": true,
+              "stress": 1
+            },
+            {
+              "r": "𐑒"
+            },
+            {
+              "r": "𐑖"
+            },
+            {
+              "r": "𐑩",
+              "vowel": true
+            },
+            {
+              "r": "𐑯"
+            },
+            {
+              "r": "𐑼",
+              "vowel": true
+            },
+            {
+              "r": "𐑦",
+              "vowel": true
+            },
+            {
+              "r": "𐑟"
+            }
+          ]
+        },
+        {
+          "kind": "punct",
+          "latin": ",",
+          "shavian": ",",
+          "pos": ",",
+          "pos_group": "other"
+        },
+        {
+          "kind": "space",
+          "latin": " ",
+          "shavian": " "
+        },
+        {
+          "kind": "word",
+          "latin": "photography",
+          "shavian": "𐑓𐑩𐑑𐑪𐑜𐑮𐑩𐑓𐑦",
+          "pos": "NN",
+          "pos_group": "noun",
+          "lemma": "photography",
+          "syllables": 4,
+          "letters": [
+            {
+              "r": "𐑓"
+            },
+            {
+              "r": "𐑩",
+              "vowel": true
+            },
+            {
+              "r": "𐑑"
+            },
+            {
+              "r": "𐑪",
+              "vowel": true,
+              "stress": 1
+            },
+            {
+              "r": "𐑜"
+            },
+            {
+              "r": "𐑮"
+            },
+            {
+              "r": "𐑩",
+              "vowel": true
+            },
+            {
+              "r": "𐑓"
+            },
+            {
+              "r": "𐑦",
+              "vowel": true
+            }
+          ]
+        },
+        {
+          "kind": "punct",
+          "latin": ",",
+          "shavian": ",",
+          "pos": ",",
+          "pos_group": "other"
+        },
+        {
+          "kind": "space",
+          "latin": " ",
+          "shavian": " "
+        },
+        {
+          "kind": "word",
+          "latin": "and",
+          "shavian": "𐑯",
+          "pos": "CC",
+          "pos_group": "other",
+          "syllables": 1,
+          "letters": [
+            {
+              "r": "𐑯"
+            }
+          ]
+        },
+        {
+          "kind": "space",
+          "latin": " ",
+          "shavian": " "
+        },
+        {
+          "kind": "word",
+          "latin": "exuberant",
+          "shavian": "𐑦𐑜𐑟𐑵𐑚𐑼𐑩𐑯𐑑",
+          "pos": "NN",
+          "pos_group": "noun",
+          "lemma": "exuberant",
+          "syllables": 4,
+          "letters": [
+            {
+              "r": "𐑦",
+              "vowel": true
+            },
+            {
+              "r": "𐑜"
+            },
+            {
+              "r": "𐑟"
+            },
+            {
+              "r": "𐑵",
+              "vowel": true,
+              "stress": 1
+            },
+            {
+              "r": "𐑚"
+            },
+            {
+              "r": "𐑼",
+              "vowel": true
+            },
+            {
+              "r": "𐑩",
+              "vowel": true
+            },
+            {
+              "r": "𐑯"
+            },
+            {
+              "r": "𐑑"
+            }
+          ]
+        },
+        {
+          "kind": "space",
+          "latin": " ",
+          "shavian": " "
+        },
+        {
+          "kind": "word",
+          "latin": "imagination",
+          "shavian": "𐑦𐑥𐑨𐑡𐑦𐑯𐑱𐑖𐑩𐑯",
+          "pos": "NN",
+          "pos_group": "noun",
+          "lemma": "imagination",
+          "syllables": 5,
+          "letters": [
+            {
+              "r": "𐑦",
+              "vowel": true
+            },
+            {
+              "r": "𐑥"
+            },
+            {
+              "r": "𐑨",
+              "vowel": true,
+              "stress": 2
+            },
+            {
+              "r": "𐑡"
+            },
+            {
+              "r": "𐑦",
+              "vowel": true
+            },
+            {
+              "r": "𐑯"
+            },
+            {
+              "r": "𐑱",
+              "vowel": true,
+              "stress": 1
+            },
+            {
+              "r": "𐑖"
+            },
+            {
+              "r": "𐑩",
+              "vowel": true
+            },
+            {
+              "r": "𐑯"
+            }
+          ]
+        },
+        {
+          "kind": "punct",
+          "latin": "!",
+          "shavian": "!",
+          "pos": ".",
+          "pos_group": "other"
+        }
+      ]
+    }
+  ]
+}
